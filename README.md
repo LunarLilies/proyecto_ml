@@ -84,7 +84,7 @@ el sistema reconoce la fruta. Corre en un computador básico **sin tarjeta gráf
 | 1. Mejorar modelos 	| Versiones v2 de ambos modelos (notebooks 01 y 02) 			| Hecho |
 | 2. Optimizar 			| Medir y convertir a TF Lite con cuantificación (notebook 03) 	| Hecho |
 | 3. API 				| `app.py` con los dos modelos, probada en local 				| Hecho |
-| 4. Automatizar 		| Pruebas y control de calidad en GitHub Actions 				| Hecho (falta subirlo a GitHub) |
+| 4. Automatizar 		| Pruebas y control de calidad en GitHub Actions 				| Hecho |
 | 5. Piloto 			| Probar en un computador de caja con fotos reales (mínimo 30 por fruta, etiquetadas con el etiquetador de la eval. 3). Meta: 85 % de exactitud 						| Pendiente |
 | 6. Producción 		| Instalar en las cajas y revisar `/monitoreo` cada semana 		| Pendiente |
 
