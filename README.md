@@ -1,5 +1,13 @@
 # Machine Learning: Evaluación 4
 
+Integrantes:
+- Luis Aros
+- Romina Caucao
+- Marcelo Iglesias
+
+Profesor Asignatura:
+- Emilio Gonzalo Soto Rojas
+
 Versión final de los dos proyectos de la asignatura: **supervivencia en el Titanic** y **clasificación de frutas**
 con una red convolucional. En esta etapa se mejoraron los modelos de la evaluación 3, se optimizaron y se dejaron
 funcionando en una API local.
