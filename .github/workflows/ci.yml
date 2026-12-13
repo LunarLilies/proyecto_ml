@@ -1,0 +1,28 @@
+# Integración continua: GitHub ejecuta esto cada vez que se sube un cambio.
+# Instala lo necesario y corre test_modelos.py. Si el código falla o un modelo nuevo
+# no cumple los mínimos (exactitud, latencia, tamaño), el cambio queda marcado en rojo
+# y no se despliega.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:     # permite ejecutarlo a mano desde la pestaña Actions
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Solo lo que usan la API y las pruebas (sin TensorFlow completo, así es más rápido)
+      - name: Instalar dependencias
+        run: pip install fastapi httpx python-multipart ai-edge-litert scikit-learn==1.9.1 pandas numpy pillow joblib pytest
+
+      - name: Pruebas y control de calidad de los modelos
+        run: pytest -v

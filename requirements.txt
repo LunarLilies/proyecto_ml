@@ -1,0 +1,16 @@
+tensorflow
+ai-edge-litert
+# Misma versión con que se guardó el modelo del Titanic (joblib)
+scikit-learn==1.9.1
+pandas
+numpy
+matplotlib
+seaborn
+pillow
+joblib
+ipykernel
+fastapi
+uvicorn
+python-multipart
+pytest
+httpx

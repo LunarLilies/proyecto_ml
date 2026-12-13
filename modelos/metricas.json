@@ -1,0 +1,116 @@
+{
+  "titanic": {
+    "version": "v2",
+    "archivo": "modelos/titanic_v2.joblib",
+    "algoritmo": "Árbol con poda",
+    "parametros": {
+      "ccp_alpha": 0.005,
+      "max_depth": 3,
+      "min_samples_leaf": 1
+    },
+    "validacion_cruzada": 0.8329,
+    "exactitud_entrenamiento": 0.8315,
+    "exactitud_prueba": 0.8324,
+    "exactitud_prueba_v1": 0.8212,
+    "tamano_kb": 5.8,
+    "latencia_ms": 3.83,
+    "fecha": "2026-12-13T01:27:18"
+  },
+  "frutas": {
+    "version": "v2",
+    "archivo": "modelos/cnn_frutas_v2.keras",
+    "parametros": 94694,
+    "epocas": 39,
+    "mejor_epoca": 33,
+    "exactitud": {
+      "Prueba Fruits-360 (fondo blanco)": 1.0,
+      "Condiciones simuladas (evaluación 3)": 0.975,
+      "Fondos nuevos (nunca vistos)": 0.7917
+    },
+    "exactitud_v1": {
+      "Prueba Fruits-360 (fondo blanco)": 1.0,
+      "Condiciones simuladas (evaluación 3)": 0.6167,
+      "Fondos nuevos (nunca vistos)": 0.4542
+    },
+    "fecha": "2026-12-13T01:05:17"
+  },
+  "produccion": {
+    "frutas": {
+      "archivo": "modelos/cnn_frutas_v2_dinamico.tflite",
+      "formato": "v2 TFLite dinamico",
+      "tamano_kb": 105.0,
+      "latencia_ms": 0.17,
+      "latencia_p95_ms": 0.24,
+      "exactitud": {
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.9917,
+        "Fondos nuevos": 0.8167
+      }
+    },
+    "titanic": {
+      "archivo": "modelos/titanic_v2.joblib",
+      "latencia_ms": 4.87
+    },
+    "comparacion_frutas": [
+      {
+        "modelo": "v1 Keras",
+        "tamano_kb": 13454.7744,
+        "latencia_ms": 10.2656,
+        "latencia_p95_ms": 11.1951,
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.6125,
+        "Fondos nuevos": 0.4458
+      },
+      {
+        "modelo": "v2 Keras",
+        "tamano_kb": 1176.2715,
+        "latencia_ms": 6.4012,
+        "latencia_p95_ms": 9.6902,
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.9917,
+        "Fondos nuevos": 0.8167
+      },
+      {
+        "modelo": "v2 TFLite float32",
+        "tamano_kb": 372.707,
+        "latencia_ms": 0.6839,
+        "latencia_p95_ms": 0.7251,
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.9917,
+        "Fondos nuevos": 0.8167
+      },
+      {
+        "modelo": "v2 TFLite float16",
+        "tamano_kb": 191.4258,
+        "latencia_ms": 0.6945,
+        "latencia_p95_ms": 0.7696,
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.9917,
+        "Fondos nuevos": 0.8167
+      },
+      {
+        "modelo": "v2 TFLite dinamico",
+        "tamano_kb": 105.0312,
+        "latencia_ms": 0.1692,
+        "latencia_p95_ms": 0.2383,
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.9917,
+        "Fondos nuevos": 0.8167
+      },
+      {
+        "modelo": "v2 TFLite int8",
+        "tamano_kb": 103.7031,
+        "latencia_ms": 0.2358,
+        "latencia_p95_ms": 0.2645,
+        "Fruits-360": 1.0,
+        "Simuladas (eval. 3)": 0.9958,
+        "Fondos nuevos": 0.8167
+      }
+    ],
+    "dependencias_mb": {
+      "tensorflow": 1286.7,
+      "ai_edge_litert": 53.5
+    },
+    "fecha": "2026-12-13T01:28:11"
+  }
+}
